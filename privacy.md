@@ -61,4 +61,4 @@ Changes are effective immediately after they are posted on this page.
 
 If you have any questions or suggestions about this Privacy Policy, please contact us at:
 
-[your@email.com](mailto:your@email.com)
+[teefaybgaming@gmail.com](mailto:teefaybgaming@gmail.com)
